@@ -1,0 +1,51 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    background-color:violet;
+    font-size: 'Times New Roman',Times,serif;
+    height:100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.car{
+    background-color:grey;
+    width:"400px";
+    padding:"30px";
+    text-align: center;
+    box-shadow: 0 10px 25px rgb(red, green, blue);
+}
+img{
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom:10px;
+}
+h2{
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+p{
+    color: white;
+    font-size: 1px;
+}
+.details p a{
+    text-decoration: none;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+.buttons a{
+    text-decoration: none;
+    background-color: blue;
+    color: burlywood;
+    padding: 7px;
+    border-radius: 5px;
+    margin: 15px;
+}
+.buttons{
+    margin-top: 30px;
+}
+.buttons a:hover{
+    background-color: lightskyblue;
+}
